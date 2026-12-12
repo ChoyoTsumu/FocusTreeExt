@@ -1,0 +1,23 @@
+# Visual Studio 缓存与构建产物
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.ipch
+
+# 日志
+*.log
+
+# 第三方参考源码（Phobos 100MB+，仅用于查阅，不参与编译）
+# 编译只需要 third_party/YRpp
+third_party/Phobos/
